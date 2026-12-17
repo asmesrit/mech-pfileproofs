@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SRIT Mechanical – NBA P-files Evidence Portal (P22 · P23 · P24)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{--g:#0b5340;--g2:#0f6b52;--g3:#e7f1ec;--gold:#b8923a;--gold2:#f6eedb;--ink:#1d2a25;--ink2:#5b6b64;--line:#d9e3de;--red:#b3261e;--redbg:#fdecea;--bg:#f6f8f7}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Roboto,"Segoe UI",Arial,sans-serif;color:var(--ink);background:var(--bg);font-size:15px;line-height:1.45}
+a{color:var(--g2)}
+header.top{background:#fff;border-bottom:4px solid var(--g);box-shadow:0 2px 0 var(--gold) inset}
+.brand{max-width:1280px;margin:0 auto;display:flex;align-items:center;gap:16px;padding:12px 20px}
+.brand img{height:62px}
+.brand .t{flex:1;text-align:center}
+.brand h1{margin:0;font-size:22px;letter-spacing:.5px;color:var(--g);font-weight:900}
+.brand .s{font-size:12px;color:var(--ink2)}
+.hero{background:linear-gradient(120deg,var(--g),#08392c);color:#fff}
+.hero .in{max-width:1280px;margin:0 auto;padding:18px 20px 0}
+.hero h2{margin:0;font-size:24px}
+.hero p{margin:4px 0 12px;color:#d8e8e1;font-size:14px}
+nav.tabs{display:flex;gap:4px;flex-wrap:wrap}
+nav.tabs a{color:#fff;text-decoration:none;padding:10px 16px;border-radius:10px 10px 0 0;font-weight:500;background:rgba(255,255,255,.08)}
+nav.tabs a.on{background:var(--bg);color:var(--g)}
+nav.tabs a:hover:not(.on){background:rgba(255,255,255,.18)}
+main{max-width:1280px;margin:0 auto;padding:20px}
+.search{display:flex;gap:10px;align-items:center;margin-bottom:16px;flex-wrap:wrap}
+.search input,.search select{padding:9px 12px;border:1px solid var(--line);border-radius:8px;font:inherit;background:#fff}
+.search input{flex:1;min-width:220px}
+.pfgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(360px,1fr));gap:18px}
+.pfcard{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.pfcard h3{margin:0;background:var(--g);color:#fff;padding:12px 16px;font-size:17px;display:flex;justify-content:space-between;align-items:center}
+.pfcard h3 span{background:var(--gold);color:#fff;border-radius:6px;padding:2px 8px;font-size:13px}
+.secrow{display:flex;align-items:center;gap:12px;padding:10px 16px;border-top:1px solid var(--line);cursor:pointer}
+.secrow:hover{background:var(--g3)}
+.secrow .code{font-weight:700;color:var(--gold);min-width:64px;font-size:13px}
+.secrow .nm{flex:1;font-size:14px}
+.secrow .big{font-weight:900;color:var(--g);font-size:20px;text-align:right}
+.secrow .big small{display:block;font-size:11px;color:var(--ink2);font-weight:400}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:0 0 18px}
+.stat{background:#fff;border:1px solid var(--line);border-left:5px solid var(--gold);border-radius:10px;padding:12px 14px}
+.stat b{display:block;font-size:26px;color:var(--g);font-weight:900}
+.stat span{font-size:13px;color:var(--ink2)}
+.subnav{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:16px;position:sticky;top:0;background:var(--bg);padding:8px 0;z-index:5}
+.subnav a{text-decoration:none;border:1px solid var(--line);background:#fff;border-radius:20px;padding:6px 12px;font-size:13px;color:var(--ink)}
+.subnav a.on{background:var(--g);color:#fff;border-color:var(--g)}
+.sec{scroll-margin-top:112px;background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:22px;overflow:hidden}
+.sech{display:flex;align-items:center;gap:14px;background:var(--g);color:#fff;padding:12px 16px}
+.sech .badge{background:var(--gold);border-radius:8px;padding:4px 10px;font-weight:700}
+.sech h3{margin:0;flex:1;font-size:18px}
+.secb{padding:14px 16px}
+.kpis{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:12px}
+.kpi{background:var(--gold2);border-radius:10px;padding:8px 14px}
+.kpi b{font-size:22px;color:var(--g);font-weight:900;margin-right:6px}
+.kpi span{font-size:13px}
+.btn{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--g2);color:var(--g2);background:#fff;border-radius:8px;padding:6px 11px;font:inherit;font-size:13px;cursor:pointer;text-decoration:none;white-space:nowrap}
+.btn:hover{background:var(--g3)}
+.btn.p{background:var(--g);color:#fff;border-color:var(--g)}
+.btn.p:hover{background:var(--g2)}
+.btn.gold{border-color:var(--gold);color:#7a5c17}
+.btn.gold:hover{background:var(--gold2)}
+.tools{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px;align-items:center}
+.thumbs{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;margin-bottom:12px}
+.thumbs img{height:150px;border:1px solid var(--line);border-radius:6px;cursor:zoom-in;background:#fff}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th{background:var(--g3);color:var(--g);text-align:left;padding:8px;font-weight:700;border-bottom:2px solid var(--gold)}
+td{padding:8px;border-bottom:1px solid var(--line);vertical-align:top}
+tr.r:hover td{background:#fafcfb}
+td.code{font-weight:700;color:var(--g);white-space:nowrap}
+td.ay{white-space:nowrap;color:var(--ink2);font-size:13px}
+.miss{display:inline-block;background:var(--redbg);color:var(--red);border-radius:6px;padding:2px 8px;font-size:12px;font-weight:700}
+.tag{display:inline-block;border-radius:5px;padding:1px 7px;font-size:11.5px;margin:2px 4px 0 0;background:var(--g3);color:var(--g)}
+.tag.au{background:var(--gold2);color:#7a5c17}
+.links{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.links a{font-size:12px;text-decoration:none;border:1px solid var(--line);border-radius:6px;padding:2px 8px;background:#fff}
+.links a:hover{border-color:var(--g2)}
+.cite{font-size:12.5px;color:var(--ink2);margin-top:3px}
+.pub{display:grid;grid-template-columns:1fr auto;gap:12px;padding:14px 16px;border-top:1px solid var(--line)}
+.pub h4{margin:0 0 4px;font-size:15px}
+.pub .acts{display:flex;flex-direction:column;gap:6px;align-items:stretch}
+.grp{background:var(--gold2);color:#6b4f12;font-weight:700;padding:8px 16px;border-top:1px solid var(--line)}
+.facg{display:grid;grid-template-columns:repeat(auto-fill,minmax(360px,1fr));gap:16px}
+.fac{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px}
+.fac h4{margin:0;color:var(--g)}
+.fac .d{font-size:12.5px;color:var(--ink2);margin-bottom:8px}
+.fac .m{display:flex;gap:8px;margin:8px 0;flex-wrap:wrap}
+.fac .m div{background:var(--g3);border-radius:8px;padding:6px 10px;font-size:12px}
+.fac .m b{font-size:16px;color:var(--g);display:block}
+.fac .sh{display:flex;gap:6px;margin-top:8px;overflow-x:auto}
+.fac .sh img{height:70px;border:1px solid var(--line);border-radius:4px;cursor:zoom-in}
+.note{font-size:12.5px;color:var(--ink2)}
+.empty{padding:20px;text-align:center;color:var(--ink2)}
+/* modal */
+.modal{position:fixed;inset:0;background:rgba(8,25,20,.72);display:none;z-index:50;align-items:center;justify-content:center;padding:18px}
+.modal.on{display:flex}
+.mbox{background:#fff;border-radius:14px;width:min(1200px,100%);height:min(94vh,1100px);display:flex;flex-direction:column;overflow:hidden}
+.mhead{display:flex;gap:12px;align-items:flex-start;padding:12px 16px;background:var(--g);color:#fff}
+.mhead .c{background:var(--gold);border-radius:8px;padding:4px 10px;font-weight:700;white-space:nowrap}
+.mhead .tt{flex:1}
+.mhead .tt b{display:block;font-size:16px}
+.mhead .tt span{font-size:12.5px;color:#d8e8e1}
+.mhead button{background:transparent;border:1px solid rgba(255,255,255,.5);color:#fff;border-radius:8px;padding:5px 10px;cursor:pointer;font:inherit}
+.mbar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;padding:8px 16px;border-bottom:1px solid var(--line);background:#fafcfb}
+.mbody{flex:1;background:#525659;position:relative}
+.mbody iframe{width:100%;height:100%;border:0;background:#fff}
+.mbody.img{overflow:auto;background:#3b3f41;text-align:center}
+.mbody.img img{max-width:100%;margin:10px auto;display:block;background:#fff}
+.nav2{position:absolute;top:50%;transform:translateY(-50%);background:rgba(255,255,255,.9);border:0;border-radius:50%;width:42px;height:42px;font-size:22px;cursor:pointer}
+.nav2.l{left:12px}.nav2.r{right:12px}
+footer{max-width:1280px;margin:0 auto;padding:10px 20px 30px;color:var(--ink2);font-size:12.5px}
+@media (max-width:700px){.brand img{height:44px}.brand h1{font-size:15px}.pub{grid-template-columns:1fr}.pub .acts{flex-direction:row;flex-wrap:wrap}th.hm,td.hm{display:none}}
+@media print{header.top,.hero nav,.search,.subnav,.tools,.btn{display:none}}
+</style>
+</head>
+<body>
+<header class="top"><div class="brand">
+  <img src="img/logo_snr.png" alt="SNR Sons Trust logo">
+  <div class="t"><h1>SRI RAMAKRISHNA INSTITUTE OF TECHNOLOGY</h1>
+  <div class="s">Educational Service: SNR Sons Charitable Trust · Autonomous · Reaccredited by NAAC with 'A' Grade · ISO 21001:2018 Certified<br>Approved by AICTE, New Delhi · Permanently affiliated to Anna University, Chennai · Coimbatore – 641 010</div></div>
+  <img src="img/logo_srit.png" alt="SRIT logo">
+</div></header>
+<div class="hero"><div class="in">
+  <h2>Department of Mechanical Engineering · NBA P-files Evidence Portal</h2>
+  <p>Summary of the P22, P23 and P24 files with every proof one click away · NBA Tier I (UG) · Assessment years 2022-23 to 2024-25, with 2025-26 (CAY) and Jun–Nov 2026</p>
+  <nav class="tabs" id="tabs"></nav>
+</div></div>
+<main id="main"></main>
+<footer id="foot"></footer>
+
+<div class="modal" id="modal" onclick="if(event.target===this)closeM()"><div class="mbox">
+  <div class="mhead"><div class="c" id="mcode"></div><div class="tt"><b id="mtitle"></b><span id="msub"></span></div><button onclick="closeM()">Close ✕</button></div>
+  <div class="mbar" id="mbar"></div>
+  <div class="mbody" id="mbody"></div>
+</div></div>
+
+<script src="data.js"></script>
+<script>
+const N=window.NBA, I=N.items;
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const PF=['P22','P23','P24'];
+const secName=(pf,s)=>(N.secs[pf]||{})[s]||s;
+const secItems=(pf,s)=>I.filter(i=>i.pf===pf&&i.sec===s);
+const isPub=i=>i.pf==='P24'&&i.sec==='6.2.1';
+const local=location.protocol==='file:';
+const srcTxt=s=>String(s||'').replace(/Uploaded to this chat/g,'Provided by the department');
+const short=s=>s.startsWith('Annexure A')?'Annex A':s.startsWith('Annexure B')?'Annex B':s.split(' ')[0];
+function tabsHTML(cur){
+  const t=[['overview','Overview'],['P22','P22 · 6.1.1–6.1.5'],['P23','P23 · 6.1.6–6.1.7'],['P24','P24 · 6.2'],['pubs','Publications (Scopus / DOI)'],['faculty','Faculty research IDs']];
+  $('tabs').innerHTML=t.map(([k,l])=>`<a href="#${k}" class="${cur===k?'on':''}">${l}</a>`).join('');
+}
+function proofBtn(i,label='View proof'){
+  if(i.missing) return '<span class="miss">Proof missing</span>';
+  if(i.see) return `<a class="btn" href="javascript:openProof(findItem('${i.pf}','${i.see}'))">See ${i.see}</a>`;
+  if(!i.file) return '<span class="miss">No proof</span>';
+  return `<button class="btn p" onclick="openProof(I[${I.indexOf(i)}])">📄 ${label}${i.pages?` <small>(${i.pages} p)</small>`:''}</button>`;
+}
+function extraBtns(i){
+  return (i.extra||[]).map((e,k)=>`<button class="btn gold" onclick="openExtra(${I.indexOf(i)},${k})">🧾 ${esc(e.label)} <small>(${e.pages} p)</small></button>`).join('');
+}
+function openExtra(n,k){const i=I[n],e=i.extra[k];openProof({...i,file:e.file,pages:e.pages,title:i.title+' – '+e.label,src:e.note||i.src})}
+function fullBtn(i){
+  if(!i.full) return extraBtns(i);
+  return `<button class="btn gold" onclick="openFull(I[${I.indexOf(i)}])">📑 Full paper <small>(${i.fullpages} p)</small></button>`+extraBtns(i);
+}
+function openFull(i){openProof({...i,file:i.full,pages:i.fullpages,title:i.title+' – full paper'})}
+function findItem(pf,code){return I.find(i=>i.pf===pf&&i.code===code)}
+function linkList(i){
+  const L=[...(i.links||[]).map(l=>[l[0],l[1]]),...(i.xlinks||[]).map(u=>[u.replace(/^https?:\/\/(www\.)?/,'').slice(0,40),u])];
+  if(!L.length) return '';
+  return '<div class="links">'+L.map(([n,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener">${/scopus/i.test(n)?'🔎 ':/doi|paper/i.test(n)?'🔗 ':''}${esc(n)} ↗</a>`).join('')+'</div>';
+}
+/* ---------- Overview ---------- */
+function overview(){
+  const tot=I.filter(i=>i.file).length, pages=I.reduce((a,i)=>a+(i.pages||0),0), miss=I.filter(i=>i.missing).length;
+  let h=`<div class="stats">
+    <div class="stat"><b>3</b><span>P-files (P22, P23, P24)</span></div>
+    <div class="stat"><b>${tot}</b><span>proof documents linked</span></div>
+    <div class="stat"><b>${pages}</b><span>proof pages</span></div>
+    <div class="stat"><b>44</b><span>publications with DOI / Scopus links</span></div>
+    <div class="stat"><b>${I.filter(i=>i.pf==='P24'&&i.sec==='6.2.3').length}</b><span>patents / designs and products</span></div></div>
+  <div class="search"><input id="gq" placeholder="Search every proof: faculty name, course, company, paper title, code (e.g. C12, J24-7)…" oninput="gsearch()"></div>
+  <div id="gres"></div><div class="pfgrid">`;
+  for(const pf of PF){
+    const inf=N.info[pf];
+    h+=`<div class="pfcard"><h3>${pf==='P22'?'NBA P22':pf==='P23'?'NBA P23':'NBA P24'} <span>${pf==='P24'?'Criterion 6.2':'Criterion 6.1'}</span></h3>
+      <div class="note" style="padding:8px 16px">${esc(inf.title.split('–')[1]||'')}</div>`;
+    for(const s of inf.order){
+      const k=inf.kpi[s]||[];
+      h+=`<div class="secrow" onclick="location.hash='#${pf}/${encodeURIComponent(s)}'"><div class="code">${esc(short(s))}</div><div class="nm">${esc(secName(pf,s))}</div><div class="big">${esc(k[0]?k[0][0]:'')}<small>${esc(k[0]?k[0][1]:'')}</small></div></div>`;
+    }
+    h+='</div>';
+  }
+  h+='</div>';
+  $('main').innerHTML=h;
+}
+function rowHTML(i,showSec){
+  return `<tr class="r"><td class="code">${esc(i.code)}</td>${showSec?`<td class="ay">${esc(i.pf)} · ${esc(short(i.sec))}</td>`:''}<td class="ay">${esc(i.ay||'–')}</td><td class="hm">${esc(i.fac||'–')}</td>
+   <td>${esc(i.title)}${i.cite?`<div class="cite">${esc(i.cite)}</div>`:''}${i.src?`<div class="note">Source: ${esc(srcTxt(i.src))}</div>`:''}${linkList(i)}</td><td><div style="display:flex;flex-direction:column;gap:6px">${proofBtn(i)}${fullBtn(i)}</div></td></tr>`;
+}
+function gsearch(){
+  const q=$('gq').value.trim().toLowerCase(); if(q.length<2){$('gres').innerHTML='';return}
+  const r=I.filter(i=>[i.code,i.title,i.fac,i.cite,i.ay,i.sec,i.src].join(' ').toLowerCase().includes(q));
+  $('gres').innerHTML=`<div class="sec"><div class="sech"><h3>${r.length} match${r.length===1?'':'es'} for “${esc(q)}”</h3></div><div class="secb" style="overflow-x:auto"><table><tr><th>Code</th><th>File · section</th><th>Year</th><th class="hm">Faculty</th><th>Item</th><th>Proof</th></tr>${r.slice(0,150).map(i=>rowHTML(i,true)).join('')}</table></div></div>`;
+}
+/* ---------- P-file ---------- */
+function pfile(pf,focus){
+  const inf=N.info[pf];
+  let h=`<h2 style="margin:0 0 6px;color:var(--g)">${esc(inf.title)}</h2>
+  <div class="tools">${(N.pages[pf+'|glance']||[]).length?`<button class="btn gold" onclick="openPages('${pf}|glance','Faculty Participation at a Glance')">👥 Faculty participation at a glance</button>`:''}
+  ${(N.pages[pf+'|cover']||[]).length?`<button class="btn gold" onclick="openPages('${pf}|cover','Cover page')">📘 Cover</button>`:''}
+  ${local?`<a class="btn" href="../Final Prints/Department P files/${encodeURIComponent(inf.book)}" target="_blank">📚 Open the full ${pf} book (PDF)</a>`:''}
+</div>
+  <div class="subnav">${inf.order.map(s=>`<a href="#${pf}/${encodeURIComponent(s)}" id="sn-${cssid(s)}">${esc(short(s))} · ${esc(s.startsWith('Annexure')?secName(pf,s).split('–')[1]:secName(pf,s).split(' ').slice(0,3).join(' ')+'…')}</a>`).join('')}</div>`;
+  for(const s of inf.order){
+    const its=secItems(pf,s), pg=N.pages[pf+'|'+s]||[];
+    const ays=[...new Set(its.map(i=>i.ay).filter(Boolean))].sort().reverse();
+    const facs=[...new Set(its.flatMap(i=>(i.fac||'').split(/,\s*(?=(?:Dr|Mr|Ms)\.)/)).map(x=>x.replace(/\s*\(.*\)/,'').trim()).filter(Boolean))].sort();
+    const att=its.filter(i=>i.file).length, mis=its.filter(i=>i.missing).length;
+    h+=`<section class="sec" id="s-${cssid(s)}"><div class="sech"><span class="badge">${esc(short(s))}</span><h3>${esc(secName(pf,s))}</h3></div><div class="secb">
+      <div class="kpis">${(inf.kpi[s]||[]).map(k=>`<div class="kpi"><b>${esc(k[0])}</b><span>${esc(k[1])}</span></div>`).join('')}
+      <div class="kpi" style="background:var(--g3)"><b>${att}</b><span>proof documents${mis?` · <span class="miss">${mis} missing</span>`:''}</span></div></div>
+      ${pg.length?`<div class="note" style="margin-bottom:6px">Summary, charts and details tables from the ${pf} file (click to enlarge):</div><div class="thumbs">${pg.map((p,k)=>`<img loading="lazy" src="${p}" onclick="openPages('${pf}|${esc(s)}','${esc(short(s))} – summary and details',${k})" alt="page">`).join('')}</div>`:''}
+      ${its.length>6?`<div class="search"><input placeholder="Filter this section…" oninput="filt(this,'${cssid(s)}')"><select onchange="filt(this.parentNode.firstElementChild,'${cssid(s)}')"><option value="">All years</option>${ays.map(a=>`<option>${esc(a)}</option>`).join('')}</select><select onchange="filt(this.parentNode.firstElementChild,'${cssid(s)}')"><option value="">All faculty</option>${facs.map(a=>`<option>${esc(a)}</option>`).join('')}</select></div>`:''}
+      <div style="overflow-x:auto"><table id="t-${cssid(s)}"><tr><th>Code</th><th>Year</th><th class="hm">Faculty</th><th>${pf==='P24'&&s==='6.2.1'?'Publication':'Item'}</th><th>Proof</th></tr>
+      ${its.map(i=>rowHTML(i,false)).join('')||'<tr><td colspan="5" class="empty">No items</td></tr>'}</table></div>
+    </div></section>`;
+  }
+  $('main').innerHTML=h;
+  if(focus){const e=$('s-'+cssid(focus)); if(e) setTimeout(()=>e.scrollIntoView({behavior:'instant',block:'start'}),30); const a=$('sn-'+cssid(focus)); if(a) a.classList.add('on')}
+  else window.scrollTo(0,0);
+}
+function cssid(s){return s.replace(/[^A-Za-z0-9]/g,'_')}
+function filt(inp,id){
+  const box=inp.parentNode, sel=box.querySelectorAll('select'), q=inp.value.toLowerCase(), ay=sel[0].value, fa=sel[1].value;
+  $('t-'+id).querySelectorAll('tr.r').forEach(tr=>{const t=tr.textContent.toLowerCase(), c=tr.children;
+    tr.style.display=(!q||t.includes(q))&&(!ay||c[1].textContent===ay)&&(!fa||c[2].textContent.includes(fa))?'':'none'});
+}
+/* ---------- Publications ---------- */
+function pubs(){
+  const P=I.filter(isPub);
+  const cat={J:'Journal papers',C:'Conference papers',B:'Book chapters'};
+  let h=`<h2 style="margin:0 0 6px;color:var(--g)">Publications (P24 · 6.2.1) – paper, Scopus and indexing proofs</h2>
+  <p class="note">“Indexing proof” opens the P24 proof pages (indexing details and first page). “Full paper” opens the complete published paper where the department holds a copy. The buttons go straight to the paper (DOI / publisher page), the journal's Scopus source record, Web of Science Master Journal List, SCImago quartile and Google Scholar. “Search title in Scopus” opens Scopus with the paper title (Scopus may ask you to sign in through the institution).</p>
+  <div class="stats"><div class="stat"><b>${P.length}</b><span>publications</span></div><div class="stat"><b>${P.filter(p=>p.code[0]==='J').length}</b><span>journal papers</span></div><div class="stat"><b>${P.filter(p=>p.code[0]==='C').length}</b><span>conference papers</span></div><div class="stat"><b>${P.filter(p=>p.code[0]==='B').length}</b><span>book chapters</span></div><div class="stat"><b>${P.filter(p=>/scopus|yes/i.test((p.scopus||'')+(p.index||''))).length}</b><span>Scopus-indexed (as recorded)</span></div><div class="stat"><b>${P.filter(p=>p.full).length}</b><span>full papers on file</span></div></div>
+  <div class="search"><input id="pq" placeholder="Search title, author, journal, faculty…" oninput="pf2()"><select id="py" onchange="pf2()"><option value="">All years</option>${[...new Set(P.map(p=>p.ay))].sort().reverse().map(a=>`<option>${a}</option>`).join('')}</select><select id="pt" onchange="pf2()"><option value="">All types</option><option value="J">Journal papers</option><option value="C">Conference papers</option><option value="B">Book chapters</option></select></div>
+  <div class="sec" id="publist">`;
+  let last='';
+  for(const p of P){
+    const g=cat[p.code[0]]+' · '+p.ay; if(g!==last){h+=`<div class="grp" data-g="${g}">${esc(g)}</div>`;last=g}
+    const tags=[];
+    if(p.scopus) tags.push('Scopus '+(p.scopus==='No'?'✗':'✓'));else if(/scopus/i.test(p.index||'')) tags.push('Scopus ✓');
+    if(p.wos&&p.wos!=='-') tags.push('WoS: '+p.wos); if(p.jif&&p.jif!=='-') tags.push('IF '+p.jif); if(p.q&&p.q!=='-') tags.push(p.q);
+    if(!p.scopus&&p.index&&p.index!=='-'&&!/scopus/i.test(p.index)) tags.push(p.index);
+    h+=`<div class="pub" data-ay="${esc(p.ay)}" data-t="${p.code[0]}"><div><h4><span style="color:var(--gold)">${esc(p.code)}</span> · ${esc(p.title)}</h4>
+      <div class="cite">${esc(p.cite||p.authors||'')}</div>
+      <div>${tags.map(t=>`<span class="tag">${esc(t)}</span>`).join('')}${(p.fac||'').split(/,\s*(?=(?:Dr|Mr|Ms)\.)/).map(f=>`<span class="tag au">${esc(f)}</span>`).join('')}${p.journal?`<span class="tag">${esc(p.journal)}</span>`:''}</div>
+      ${linkList(p)}</div><div class="acts">${proofBtn(p,'Indexing proof')}${fullBtn(p)}${p.full?'':'<span class="note">Full paper not on file</span>'}</div></div>`;
+  }
+  $('main').innerHTML=h+'</div>';
+}
+function pf2(){
+  const q=$('pq').value.toLowerCase(), y=$('py').value, t=$('pt').value;
+  document.querySelectorAll('#publist .pub').forEach(d=>d.style.display=(!q||d.textContent.toLowerCase().includes(q))&&(!y||d.dataset.ay===y)&&(!t||d.dataset.t===t)?'':'none');
+  document.querySelectorAll('#publist .grp').forEach(g=>{let n=g.nextElementSibling,any=false;while(n&&!n.classList.contains('grp')){if(n.style.display!=='none')any=true;n=n.nextElementSibling}g.style.display=any?'':'none'});
+}
+/* ---------- Faculty ---------- */
+function faculty(){
+  let h=`<h2 style="margin:0 0 6px;color:var(--g)">Faculty research IDs and profiles</h2><p class="note">IDs, citation counts and profile screenshots as recorded in the Publications Proof Book (December 2026). Click a screenshot to enlarge; the buttons open the live profiles.</p><div class="facg">`;
+  N.fac.forEach((f,k)=>{
+    const L=[];
+    if(f.scopus) L.push(['Scopus author profile','https://www.scopus.com/authid/detail.uri?authorId='+f.scopus]);
+    if(f.wos) L.push(['Web of Science','https://www.webofscience.com/wos/author/record/'+f.wos]);
+    if(f.scholar) L.push(['Google Scholar','https://scholar.google.com/citations?user='+f.scholar]);
+    if(f.vidwan) L.push(['Vidwan','https://vidwan.inflibnet.ac.in/profile/'+f.vidwan]);
+    if(f.orcid) L.push(['ORCID','https://orcid.org/'+f.orcid]);
+    const gs=f.gs||[], sc=f.sc||[];
+    h+=`<div class="fac"><h4>${esc(f.name)}</h4><div class="d">${esc(f.desig)}</div>
+      <div class="m">${sc.length?`<div><b>${sc[1]}</b>Scopus citations</div><div><b>${sc[2]}</b>Scopus h-index</div><div><b>${sc[0]}</b>Scopus documents</div>`:''}${gs.length?`<div><b>${gs[0]}</b>Scholar citations</div><div><b>${gs[1]}</b>Scholar h-index</div>`:''}</div>
+      <div class="note">${f.scopus?'Scopus ID '+esc(f.scopus)+' · ':''}${f.wos?'WoS '+esc(f.wos)+' · ':''}${f.vidwan?'Vidwan '+esc(f.vidwan)+' · ':''}${f.orcid?'ORCID '+esc(f.orcid):''}</div>
+      <div class="links">${L.map(([n,u])=>`<a href="${u}" target="_blank" rel="noopener">${n} ↗</a>`).join('')}</div>
+      <div class="sh">${f.shots.map((s,j)=>`<img loading="lazy" src="${s[1]}" title="${esc(s[0])}" onclick="openFac(${k},${j})">`).join('')}</div></div>`;
+  });
+  $('main').innerHTML=h+'</div>';
+}
+/* ---------- To confirm ---------- */
+function confirmPage(){
+  const M=I.filter(i=>i.missing);
+  let h=`<h2 style="margin:0 0 6px;color:var(--g)">Points to confirm</h2>
+  ${M.length?`<div class="sec"><div class="sech"><h3>Proofs still missing (${M.length})</h3></div><div class="secb" style="overflow-x:auto"><table><tr><th>Code</th><th>File · section</th><th>Year</th><th class="hm">Faculty</th><th>Item</th><th>Status</th></tr>${M.map(i=>rowHTML(i,true)).join('')}</table></div></div>`:''}
+  <div class="sec"><div class="sech"><h3>P23 compiler's notes</h3></div><div class="secb"><div class="tools">
+   <button class="btn gold" onclick="openPages('P23|notes',&quot;P23 compiler's notes&quot;)">Open P23 compiler's notes (points to confirm)</button></div>
+   <p class="note">The P23 compiler's notes list the open checks (E3/E4 dates, E19 duplicate check, C2 company name, C3/C9 shared MoU, C5 addressee). Remove internal notes before the final submission.</p></div></div>`;
+  $('main').innerHTML=h;
+}
+/* ---------- Modal ---------- */
+let gal=[],gi=0,gtitle='';
+function openProof(i){
+  if(!i) return;
+  $('mcode').textContent=i.code; $('mtitle').textContent=i.title;
+  $('msub').textContent=[i.pf+' · '+secName(i.pf,i.sec), i.ay, i.fac, i.pages?i.pages+' page(s)':''].filter(Boolean).join('  ·  ');
+  const ex=linkList(i).replace('<div class="links">','').replace(/<\/div>$/,'');
+  $('mbar').innerHTML=`<a class="btn p" href="${i.file}" target="_blank">Open PDF in new tab ↗</a><a class="btn" href="${i.file}" download>⬇ Download</a>${ex?'<span class="note">Online:</span>'+ex:''}${i.src?`<span class="note">Source: ${esc(srcTxt(i.src))}</span>`:''}`;
+  $('mbody').className='mbody'; $('mbody').innerHTML=`<iframe src="${i.file}#view=FitH" title="proof"></iframe>`;
+  $('modal').classList.add('on'); document.body.style.overflow='hidden';
+}
+function openPages(key,title,k=0){gal=N.pages[key]||[];gi=k;gtitle=title;showG()}
+function openFac(k,j){const f=N.fac[k];gal=f.shots.map(s=>s[1]);gi=j;gtitle=f.name+' – '+f.shots[j][0];showG()}
+function showG(){
+  if(!gal.length)return;
+  $('mcode').textContent=(gi+1)+' / '+gal.length; $('mtitle').textContent=gtitle; $('msub').textContent='Use ← → keys to move between pages';
+  $('mbar').innerHTML=`<a class="btn" href="${gal[gi]}" target="_blank">Open image ↗</a>`;
+  $('mbody').className='mbody img';
+  $('mbody').innerHTML=`<img src="${gal[gi]}">${gal.length>1?'<button class="nav2 l" onclick="mv(-1)">‹</button><button class="nav2 r" onclick="mv(1)">›</button>':''}`;
+  $('modal').classList.add('on'); document.body.style.overflow='hidden';
+}
+function mv(d){gi=(gi+d+gal.length)%gal.length;showG()}
+function closeM(){$('modal').classList.remove('on');$('mbody').innerHTML='';gal=[];document.body.style.overflow=''}
+document.addEventListener('keydown',e=>{if(!$('modal').classList.contains('on'))return;if(e.key==='Escape')closeM();if(gal.length&&e.key==='ArrowRight')mv(1);if(gal.length&&e.key==='ArrowLeft')mv(-1)});
+/* ---------- Router ---------- */
+function route(){
+  const h=decodeURIComponent(location.hash.slice(1))||'overview';
+  const [a,b]=h.split('/');
+  tabsHTML(PF.includes(a)?a:a);
+  if(PF.includes(a)) pfile(a,b); else if(a==='pubs') pubs(); else if(a==='faculty') faculty(); else overview();
+  if(!PF.includes(a)) window.scrollTo(0,0);
+}
+window.addEventListener('hashchange',route);
+$('foot').innerHTML=`Built ${N.built} from the final P-file books in “Final Prints › Department P files” (P22 6.1.1–6.1.5 book, P23 6.1.6–6.1.7 book, P24 Criterion 6.2 book) and the Publications Proof Book. Proof PDFs are page-for-page extracts of those books. Compiled by Mr. R. Immanual, NBA Coordinator, Department of Mechanical Engineering, SRIT.`;
+route();
+</script>
+</body>
+</html>
